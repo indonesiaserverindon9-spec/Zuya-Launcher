@@ -198,7 +198,7 @@ val fetchLegalDocs by tasks.registering {
     }
 }
 
-tasks.named("preBuild") { dependsOn(fetchLegalDocs) }
+// tasks.named("preBuild") { dependsOn(fetchLegalDocs) }
 
 androidComponents {
     onVariants { variant ->
