@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
   ~ Zalith Launcher 2
-  ~ Copyright (C) 2025-2026 MovTery <movtery228@qq.com> and contributors
+  ~ Copyright (C) 2025-2026 MovTery <moverty228@qq.com> and contributors
   ~
   ~ This program is free software: you can redistribute it and/or modify
   ~ it under the terms of the GNU General Public License as published by
@@ -19,7 +19,7 @@
 
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item
-        android:drawable="@drawable/ic_launcher_foreground"
+        android:drawable="@mipmap/ic_launcher_foreground"
         android:width="220dp"
         android:height="220dp"
         android:gravity="center"/>
